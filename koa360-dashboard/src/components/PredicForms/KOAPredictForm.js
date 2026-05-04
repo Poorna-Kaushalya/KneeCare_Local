@@ -620,11 +620,6 @@ export default function KOAPredictForm({
                       <span className="font-extrabold">{result.diagnosis}</span>
                     </p>
 
-                    <p className="text-blue-700">
-                      Severity:{" "}
-                      <span className="font-extrabold">{result.severity}</span>
-                    </p>
-
                     <p className="text-emerald-700 text-sm font-semibold mt-2">
                       Patient record updated successfully.
                     </p>
